@@ -19,11 +19,11 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Alex Chen — Frontend Engineer',
-  description: 'I build high-performance systems. Frontend engineer specialising in React, Next.js, and motion design.',
+  title: 'Mahesh Ch — Full Stack Engineer',
+  description: 'I don\'t build features. I build systems that scale. Full Stack Engineer specialising in React, Node.js, and scalable system design.',
   openGraph: {
-    title: 'Alex Chen — Frontend Engineer',
-    description: 'I build high-performance systems.',
+    title: 'Mahesh Ch — Full Stack Engineer',
+    description: 'I don\'t build features. I build systems that scale.',
     type: 'website',
   },
 }

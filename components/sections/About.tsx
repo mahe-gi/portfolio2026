@@ -91,16 +91,16 @@ export default function About() {
         {/* Prose */}
         <div ref={paragraphsRef} className="md:col-span-7 space-y-5">
           <p data-animate className="text-body opacity-80">
-            I started writing code to solve problems that bothered me. Not to land a job — to make things work better than they did before.
+            I like building things that actually solve real problems. Not ideas that look good on paper but fall apart in production.
           </p>
           <p data-animate className="text-body opacity-80">
-            Over the past six years I&apos;ve shipped products used by millions, rebuilt systems that were quietly failing, and led teams through the kind of complexity that doesn&apos;t show up in job descriptions.
+            I think in systems. How something starts, how it scales, how it delivers value. Whether that&apos;s a product, a business, or a line of code, the architecture matters as much as the feature.
           </p>
           <p data-animate className="text-body opacity-80">
-            My approach is simple: understand the constraint, design for the edge case, ship with confidence. I care about the gap between what a product promises and what it actually delivers.
+            What drives me is the gap between how things are and how much better they could be with the right execution. I care about simplicity, speed, and impact. Doing fewer things, but doing them really well.
           </p>
           <p data-animate className="text-body opacity-80">
-            When I&apos;m not building, I&apos;m thinking about why things break — and how to make them not.
+            At the core, I&apos;m focused on creating work that lasts and genuinely helps people.
           </p>
         </div>
       </div>

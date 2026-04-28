@@ -64,7 +64,7 @@ export default function Hero() {
     }
   }, [mouse, prefersReduced])
 
-  const headline = ['Alex', 'Chen']
+  const headline = ['Mahesh', 'Ch']
 
   return (
     <section
@@ -88,7 +88,7 @@ export default function Hero() {
             color: 'currentColor',
           }}
         >
-          AC
+          MC
         </span>
       </div>
 

@@ -53,16 +53,16 @@ export default function CTA() {
             variants={prefersReduced ? undefined : fadeInUp}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <Button href="mailto:alex@example.com" variant="primary">
+            <Button href="mailto:chmahesh.dev@gmail.com" variant="primary">
               Send a message
             </Button>
             <Button
-              href="https://cal.com/alexchen"
+              href="https://linkedin.com/in/chmahesh01"
               target="_blank"
               rel="noopener noreferrer"
               variant="ghost"
             >
-              Book 30 minutes
+              Connect on LinkedIn
             </Button>
           </motion.div>
         </motion.div>

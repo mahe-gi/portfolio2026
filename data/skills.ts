@@ -6,14 +6,14 @@ export interface SkillGroup {
 export const skills: SkillGroup[] = [
   {
     label: 'Frontend',
-    items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'GSAP'],
+    items: ['React.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'Vite'],
   },
   {
     label: 'Backend',
-    items: ['Node.js', 'PostgreSQL', 'Redis', 'tRPC', 'Prisma', 'Edge Runtime'],
+    items: ['Node.js', 'Express.js', 'NestJS', 'REST APIs', 'JWT Auth', 'PostgreSQL', 'MongoDB', 'Redis'],
   },
   {
     label: 'Tools',
-    items: ['Figma', 'Vercel', 'Docker', 'GitHub Actions', 'Storybook', 'Turborepo'],
+    items: ['Git', 'GitHub', 'PM2', 'Postman', 'TypeORM', 'Agile'],
   },
 ]

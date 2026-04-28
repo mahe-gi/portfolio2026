@@ -71,7 +71,7 @@ export default function Navbar() {
           className="text-sm font-semibold tracking-widest uppercase"
           data-cursor-hover
         >
-          AC
+          MC
         </a>
 
         {/* Desktop nav */}

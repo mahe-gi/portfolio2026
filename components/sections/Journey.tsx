@@ -114,7 +114,7 @@ export default function Journey() {
                     <ul className="space-y-2">
                       {exp.impact.map((point, j) => (
                         <li key={j} className="text-body opacity-70 flex gap-3">
-                          <span className="opacity-40 shrink-0 mt-1">—</span>
+                          <span className="opacity-40 shrink-0 mt-1">·</span>
                           <span>{point}</span>
                         </li>
                       ))}
