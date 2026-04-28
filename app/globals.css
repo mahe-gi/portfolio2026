@@ -1,26 +1,148 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ============================================================
+   Design Tokens — Tailwind v4 @theme block
+   ============================================================ */
+@theme {
+  /* Colours */
+  --color-bg-dark: #0a0a0a;
+  --color-bg-light: #f5f5f0;
+  --color-fg-dark: #f0f0eb;
+  --color-fg-light: #0f0f0f;
+  --color-accent: #e8e0d0;
+  --color-muted: #666660;
+  --color-border: #2a2a28;
+
+  /* Project chapter colour fields */
+  --color-project-1: #1a1a2e;
+  --color-project-2: #0d1f0d;
+  --color-project-3: #1f0d0d;
+  --color-project-4: #1a1a1a;
+
+  /* Typography — font families */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Typography — sizes */
+  --text-display: clamp(3rem, 8vw, 6rem);
+  --leading-display: 0.95;
+  --tracking-display: -0.04em;
+
+  --text-heading: clamp(2rem, 5vw, 4rem);
+  --leading-heading: 1.05;
+  --tracking-heading: -0.03em;
+
+  --text-body: clamp(1rem, 1.5vw, 1.125rem);
+  --leading-body: 1.7;
+  --tracking-body: 0em;
+
+  --text-caption: 0.75rem;
+  --leading-caption: 1.4;
+  --tracking-caption: 0.08em;
+
+  /* Spacing */
+  --section-padding-y: clamp(4rem, 10vw, 7.5rem);
+  --section-padding-x: clamp(1.5rem, 5vw, 5rem);
+  --content-max-width: 87.5rem;
+  --grid-gap: clamp(1rem, 2vw, 1.5rem);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ============================================================
+   Base styles
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg-dark);
+  color: var(--color-fg-dark);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* ============================================================
+   Theme overrides — controlled by .dark / .light on <html>
+   (set by next-themes with attribute="class")
+   ============================================================ */
+html.dark body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-fg-dark);
+}
+
+html.light body {
+  background-color: var(--color-bg-light);
+  color: var(--color-fg-light);
+}
+
+/* ============================================================
+   Typography utility classes
+   ============================================================ */
+.text-display {
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.text-heading {
+  font-size: var(--text-heading);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.text-body {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.text-caption {
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  letter-spacing: var(--tracking-caption);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   Layout utility classes
+   ============================================================ */
+.section-padding {
+  padding-top: var(--section-padding-y);
+  padding-bottom: var(--section-padding-y);
+  padding-left: var(--section-padding-x);
+  padding-right: var(--section-padding-x);
+}
+
+/* ============================================================
+   Custom cursor utility
+   ============================================================ */
+.cursor-none {
+  cursor: none;
+}
+
+/* ============================================================
+   Reduced motion — disable all animations
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
 }
